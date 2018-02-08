@@ -19,6 +19,5 @@
 ![](https://github.com/shasa08/labmod17_ex3/blob/master/img/tutorial/con%20cut%20creo%20il%20foro.JPG)
 ## 10) con shift+ move e shift+ rotate modello le tubature
 ![](https://github.com/shasa08/labmod17_ex3/blob/master/img/tutorial/con%20shift%20e%20move%20modello%20le%20tubature.JPG)
-## 11) applico il modificatore turbosmooth
-![](https://github.com/shasa08/labmod17_ex3/blob/master/img/tutorial/applico%20turbosmooth%20e%20symmetry.JPG)
+
 
